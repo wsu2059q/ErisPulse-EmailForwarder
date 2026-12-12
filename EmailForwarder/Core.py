@@ -21,6 +21,8 @@ class Main(BaseModule):
     """
     邮件转发模块主类
     """
+
+    min_sdk_version = "2.10.0"
     
     def __init__(self):
         self.sdk = sdk
